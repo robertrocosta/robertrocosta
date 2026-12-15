@@ -4,7 +4,7 @@
 📍 Maceió, Alagoas (AL) — Brasil *(disponível para atuação Remota, Maceió/AL e polos do Nordeste)*  
 🎓 Graduando em **Bacharelado em Matemática** na **Universidade Federal de Alagoas (UFAL)** *(ingresso 08/2021 / 2021.1 • previsão de formatura 12/2027 / 2027.2 • `2.140h / 2.860h` integralizadas oficialmente em 14/12/2026, `~2.300h` estimadas após lançamento de Física 3 e Programação 1)* • Representante Discente Titular no **CONSIM / IM-UFAL (`10/2025–10/2027`)**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil%20Profissional-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robert-rodrigo-o-209b7a10a)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil%20Profissional-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robertrocosta)
 [![GitHub](https://img.shields.io/badge/GitHub-robertrocosta-181717?logo=github&logoColor=white)](https://github.com/robertrocosta)
 [![Lattes](https://img.shields.io/badge/CNPq-Curr%C3%ADculo%20Lattes-1D4ED8)](https://busca-cv-lattes.cnpq.br/curriculo/1560998518263724)
 [![Email](https://img.shields.io/badge/Contato-robertrocosta%40proton.me-047857)](mailto:robertrocosta@proton.me)
