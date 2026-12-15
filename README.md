@@ -11,7 +11,7 @@
 
 - **GitHub:** `robertrocosta`• **E-mail:** `robertrocosta@proton.me` • **Lattes:** [`1560998518263724`](https://busca-cv-lattes.cnpq.br/curriculo/1560998518263724)
 
-> **English Summary:** Mathematics undergraduate at UFAL (Maceió/AL, Brazil; enrolled 2021.1, expected graduation 2027.2) combining rigorous quantitative foundations with practical engineering in **Data Science**, **Explainable Machine Learning (XGBoost, LightGBM, TreeSHAP)**, **Geospatial Clustering (DBSCAN)**, **Computer Vision (OpenCV + Gemini OCR)**, **Psychometrics (IRT 3PL)**, **Multi-Agent AI Orchestration**, and **Python/Web/Linux Systems**.
+> **English Summary:** Mathematics undergraduate at UFAL (Maceió/AL, Brazil; expected graduation 2027.2) combining rigorous quantitative foundations with practical engineering in **Data Science**, **Explainable Machine Learning (XGBoost, LightGBM, TreeSHAP)**, **Geospatial Clustering (DBSCAN)**, **Computer Vision (OpenCV + Gemini OCR)**, **Psychometrics (IRT 3PL)**, **Multi-Agent AI Orchestration**, and **Python/Web/Linux Systems**.
 
 ---
 
