@@ -1,4 +1,4 @@
-# Olá, eu sou Robert Rodrigo Oliveira Costa 👋
+# Olá, eu sou Robert Costa 👋
 
 **Análise de Dados | Machine Learning & XAI | Automação Inteligente com IA & Agentes | Desenvolvimento Python & Web**  
 📍 Maceió, Alagoas (AL) — Brasil *(disponível para atuação Remota, Maceió/AL e polos do Nordeste)*  
