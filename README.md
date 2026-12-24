@@ -2,7 +2,7 @@
 
 **Análise de Dados | Machine Learning & XAI | Automação Inteligente com IA & Agentes | Desenvolvimento Python & Web**  
 📍 Maceió, Alagoas (AL) — Brasil *(disponível para atuação Remota, Maceió/AL e polos do Nordeste)*  
-🎓 Graduando em **Bacharelado em Matemática** na **Universidade Federal de Alagoas (UFAL)** *(previsão de formatura 12/2027 / 2027.2 • `2.300h / 2.860h` integralizadas* • Representante Discente Titular no **CONSIM / IM-UFAL (`10/2025–10/2027`)**
+🎓 Graduando em **Bacharelado em Matemática** na **Universidade Federal de Alagoas (UFAL)** *(previsão de formatura 06/2027 / 2027.2 • `2.300h / 2.860h` integralizadas* • Representante Discente Titular no **CONSIM / IM-UFAL (`10/2025–10/2027`)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil%20Profissional-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robertrocosta)
 [![GitHub](https://img.shields.io/badge/GitHub-robertrocosta-181717?logo=github&logoColor=white)](https://github.com/robertrocosta)
